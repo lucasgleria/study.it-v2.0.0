@@ -43,3 +43,7 @@ Neste repositório está a nova versão desse projeto, agora feito por um grupo 
 * [Eduardo Antônio Gonçalves Alves da Silva](https://www.linkedin.com/in/eduardo-ant%C3%B4nio-gon%C3%A7alves-da-silva-b8b84b1b8/) - Desenvolvedor UX e Programador Web
 * [Rhyan Lemos Silveira](https://www.linkedin.com/in/rhyan-lemos-silveira/) - Desenvolvedor UI e Programador Web
 * [Matheus Ramos Silva](https://www.linkedin.com/in/matheus-ra) - Desenvolvedor UI e Programador Web
+
+---
+
+Se este projeto te ajuda, você pode apoiar com um café: [buymeacoffee.com/lucasleria](https://buymeacoffee.com/lucasleria)
